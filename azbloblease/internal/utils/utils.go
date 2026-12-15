@@ -35,7 +35,7 @@ func PrintUsage(createLeaseBlobCommand, acquireCommand, renewCommand, versionCom
 	fmt.Println("List of commands and their options")
 
 	fmt.Println("")
-	fmt.Printf(fmt.Sprintf("%v - Creates a blob to be used for the lease process\n", createLeaseBlobCommand.Name()))
+	fmt.Printf("%v - Creates a blob to be used for the lease process\n", createLeaseBlobCommand.Name())
 	fmt.Println("")
 	createLeaseBlobCommand.PrintDefaults()
 	fmt.Println("")
@@ -47,7 +47,7 @@ func PrintUsage(createLeaseBlobCommand, acquireCommand, renewCommand, versionCom
 	fmt.Println("\t\tstderr - error messages")
 
 	fmt.Println("")
-	fmt.Printf(fmt.Sprintf("%v - Acquires a lease\n", acquireCommand.Name()))
+	fmt.Printf("%v - Acquires a lease\n", acquireCommand.Name())
 	fmt.Println("")
 	acquireCommand.PrintDefaults()
 	fmt.Println("")
@@ -59,7 +59,7 @@ func PrintUsage(createLeaseBlobCommand, acquireCommand, renewCommand, versionCom
 	fmt.Println("\t\tstderr - error messages")
 
 	fmt.Println("")
-	fmt.Printf(fmt.Sprintf("%v - Renews a lease for # of iterations based on an interval between\n", renewCommand.Name()))
+	fmt.Printf("%v - Renews a lease for # of iterations based on an interval between\n", renewCommand.Name())
 	fmt.Println("")
 	renewCommand.PrintDefaults()
 	fmt.Println("")
@@ -71,7 +71,7 @@ func PrintUsage(createLeaseBlobCommand, acquireCommand, renewCommand, versionCom
 	fmt.Println("\t\tstderr - diagnostic messages in every iteration and error messages")
 
 	fmt.Println("")
-	fmt.Printf(fmt.Sprintf("%v - gets tool version\n", versionCommand.Name()))
+	fmt.Printf("%v - gets tool version\n", versionCommand.Name())
 	fmt.Println("")
 	versionCommand.PrintDefaults()
 	fmt.Println("")
